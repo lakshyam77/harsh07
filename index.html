@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIWOSOFT TECHNOLOGIES PRIVATE LIMITED</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+nav {
+  background: #000;
+  color: #fff;
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+.hero {
+  background: linear-gradient(to right, #0a0a0a, #1a1a1a);
+  color: white;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero button {
+  padding: 12px 25px;
+  background: #ffcc00;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.hero button:hover {
+  background: #e6b800;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 50px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  width: 280px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.price {
+  font-size: 24px;
+  color: #007bff;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  background: #000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.card button:hover {
+  background: #333;
+}
+
+.features {
+  padding: 50px;
+  text-align: center;
+}
+
+.feature-box {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.feature {
+  width: 250px;
+  margin: 15px;
+}
+
+footer {
+  background: #000;
+  color: #ccc;
+  padding: 30px;
+  font-size: 14px;
+  text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>VIWOSOFT</h2>
+  <div>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Advanced Cyber Security Solutions</h1>
+  <p>Protect your devices, data, and business with VIWOSOFT TECHNOLOGIES PRIVATE LIMITED</p>
+  <button onclick="scrollToPlans()">Get Started</button>
+</section>
+
+<section class="plans" id="plans">
+
+  <div class="card">
+    <h3>Basic Protection</h3>
+    <p class="price">₹799 / year</p>
+    <p>✔ Antivirus Protection</p>
+    <p>✔ Malware Security</p>
+    <p>✔ Email Protection</p>
+    <button>Buy Now</button>
+  </div>
+
+  <div class="card">
+    <h3>Standard Security</h3>
+    <p class="price">₹1499 / year</p>
+    <p>✔ VPN Security</p>
+    <p>✔ Password Manager</p>
+    <p>✔ Data Protection</p>
+    <button>Buy Now</button>
+  </div>
+
+  <div class="card">
+    <h3>Premium Security</h3>
+    <p class="price">₹2499 / year</p>
+    <p>✔ Full Device Protection</p>
+    <p>✔ Cloud Backup</p>
+    <p>✔ Advanced Threat Detection</p>
+    <button>Buy Now</button>
+  </div>
+
+</section>
+
+<section class="features">
+  <h2>Why Choose VIWOSOFT?</h2>
+
+  <div class="feature-box">
+    <div class="feature">
+      <h4>Real-time Protection</h4>
+      <p>Protect against malware, ransomware, and cyber threats.</p>
+    </div>
+
+    <div class="feature">
+      <h4>Secure VPN</h4>
+      <p>Browse privately and securely from anywhere.</p>
+    </div>
+
+    <div class="feature">
+      <h4>Data Safety</h4>
+      <p>Keep your personal and business data safe.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>VIWOSOFT TECHNOLOGIES PRIVATE LIMITED</strong></p>
+  <p>Faridabad, Haryana, India</p>
+  <p>© 2026 All rights reserved.</p>
+</footer>
+
+<script>
+function scrollToPlans() {
+  document.getElementById('plans').scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
